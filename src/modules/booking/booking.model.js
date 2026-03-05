@@ -1,0 +1,7 @@
+export const seats = {
+  "1": "available",
+  "2": "available",
+  "3": "available",
+  "4": "available",
+  "5": "available",
+};
